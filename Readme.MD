@@ -1,4 +1,4 @@
-## Hi, I'm Rakib
+## Hi, I'm Md Abdur Razzak Rakib
 
 I'm a full stack engineer in Dhaka, Bangladesh, working at SparkTech Agency.
 My work usually starts on a client call, not in an editor: understand how
